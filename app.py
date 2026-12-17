@@ -36,4 +36,4 @@ demo=gr.Interface(
     title="Question Generator",
     description="Generate MCQs, short-answer, or interview-style questions from given content using Gemini.",
 )
-demo.launch(server_name="0.0.0.0", root_path="/gradio")
+demo.launch(server_name="0.0.0.0", root_path="/gradio",share=True)
